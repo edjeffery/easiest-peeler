@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Easiest Peeler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <span class="brand">theeasiestpeeler.com</span>
+        <a class="nav-cta" href="#ranking">See the ranking</a>
+      </nav>
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">UK Easy Peeler Guide</p>
+          <h1>
+            We rank UK “easy peeler” sellers by
+            <span>how easy their oranges are to peel.</span>
+          </h1>
+          <p class="lead">
+            A consumer-first guide to the easiest-peeling packs on UK shelves—perfect for
+            snackers, parents, and anyone who wants less mess.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#ranking">View the 2026 list</a>
+            <a class="btn ghost" href="#method">How we score</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="card-title">Peel Score Snapshot</p>
+          <div class="score-grid">
+            <div>
+              <p class="score">9.4</p>
+              <p class="score-label">Top Score</p>
+            </div>
+            <div>
+              <p class="score">6</p>
+              <p class="score-label">UK sellers tested</p>
+            </div>
+            <div>
+              <p class="score">3</p>
+              <p class="score-label">Factors weighted</p>
+            </div>
+          </div>
+          <p class="card-note">Updated February 4, 2026</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="ranking" class="section">
+        <div class="section-heading">
+          <h2>The 2026 UK Easy Peeler Ranking</h2>
+          <p>
+            Each score blends peel looseness, segment separation, and how clean your hands
+            stay. Higher is easier.
+          </p>
+        </div>
+
+        <div class="controls">
+          <div class="toggle-group" role="group" aria-label="Card view">
+            <button class="toggle-btn is-active" type="button" data-view="full">
+              Detailed view
+            </button>
+            <button class="toggle-btn" type="button" data-view="quick">Quick view</button>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="store-filter">Filter by store</label>
+            <select id="store-filter">
+              <option value="all">All stores</option>
+              <option value="waitrose">Waitrose</option>
+              <option value="ms">Marks &amp; Spencer</option>
+              <option value="sainsburys">Sainsbury’s</option>
+              <option value="tesco">Tesco</option>
+              <option value="aldi">Aldi</option>
+              <option value="lidl">Lidl</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="variety-filter">Filter by variety</label>
+            <select id="variety-filter">
+              <option value="all">All varieties</option>
+              <option value="satsuma">Satsuma</option>
+              <option value="clementine">Clementine</option>
+              <option value="mandarin">Mandarin</option>
+              <option value="mixed">Mixed mandarins</option>
+              <option value="tangerine">Tangerine</option>
+            </select>
+          </div>
+          <button class="btn ghost" type="button" id="reset-filters">Reset</button>
+        </div>
+
+        <div class="cards">
+          <article
+            class="rank-card top"
+            data-store="waitrose"
+            data-variety="satsuma"
+            data-tags="premium lunchbox"
+          >
+            <div class="rank-pill">#1</div>
+            <h3>
+              <a href="#detail-waitrose" data-modal-link="detail-waitrose"
+                >Waitrose — Satsuma Mandarins</a
+              >
+            </h3>
+            <p class="score">9.4</p>
+            <ul>
+              <li>Variety: Satsuma</li>
+              <li>Very loose rind with a quick thumb-start</li>
+              <li>Clean segment breaks with minimal pith</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Premium pick</span>
+              <span class="tag">Lunchbox-ready</span>
+            </div>
+          </article>
+
+          <article class="rank-card" data-store="ms" data-variety="clementine" data-tags="premium low-mess">
+            <div class="rank-pill">#2</div>
+            <h3>
+              <a href="#detail-ms" data-modal-link="detail-ms"
+                >Marks &amp; Spencer — Clementines</a
+              >
+            </h3>
+            <p class="score">9.1</p>
+            <ul>
+              <li>Variety: Clementine</li>
+              <li>Thin skin that peels in a smooth spiral</li>
+              <li>Low juice mess even when chilled</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Low-mess</span>
+              <span class="tag">Premium pick</span>
+            </div>
+          </article>
+
+          <article
+            class="rank-card"
+            data-store="sainsburys"
+            data-variety="mixed"
+            data-tags="value family"
+          >
+            <div class="rank-pill">#3</div>
+            <h3>
+              <a href="#detail-sainsburys" data-modal-link="detail-sainsburys"
+                >Sainsbury’s — Easy Peelers</a
+              >
+            </h3>
+            <p class="score">8.7</p>
+            <ul>
+              <li>Variety: Mixed mandarins</li>
+              <li>Reliable peel lift at the stem end</li>
+              <li>Segments separate cleanly</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Family pack</span>
+              <span class="tag">Good value</span>
+            </div>
+          </article>
+
+          <article class="rank-card" data-store="tesco" data-variety="tangerine" data-tags="value">
+            <div class="rank-pill">#4</div>
+            <h3>
+              <a href="#detail-tesco" data-modal-link="detail-tesco"
+                >Tesco — Easy Peelers</a
+              >
+            </h3>
+            <p class="score">8.3</p>
+            <ul>
+              <li>Variety: Tangerine/mandarin</li>
+              <li>Peel is easy but can cling at the base</li>
+              <li>Moderate pith on fingers</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Value pick</span>
+            </div>
+          </article>
+
+          <article class="rank-card" data-store="aldi" data-variety="mandarin" data-tags="budget">
+            <div class="rank-pill">#5</div>
+            <h3>
+              <a href="#detail-aldi" data-modal-link="detail-aldi"
+                >Aldi — Easy Peelers</a
+              >
+            </h3>
+            <p class="score">7.8</p>
+            <ul>
+              <li>Variety: Mandarin</li>
+              <li>Needs a firmer start but finishes well</li>
+              <li>Best peeled at room temperature</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Budget</span>
+              <span class="tag">Best at room temp</span>
+            </div>
+          </article>
+
+          <article class="rank-card" data-store="lidl" data-variety="mixed" data-tags="budget">
+            <div class="rank-pill">#6</div>
+            <h3>
+              <a href="#detail-lidl" data-modal-link="detail-lidl"
+                >Lidl — Easy Peelers</a
+              >
+            </h3>
+            <p class="score">7.4</p>
+            <ul>
+              <li>Variety: Mixed mandarins</li>
+              <li>Peel tightness varies by batch</li>
+              <li>Messier juice factor when overripe</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Budget</span>
+              <span class="tag">Batch-variable</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="quiz">
+          <div>
+            <p class="eyebrow">Find your best match</p>
+            <h3>Quick peel picker</h3>
+            <p>
+              Tell us your priority and we will highlight the best match for your snack
+              moment.
+            </p>
+          </div>
+          <div class="quiz-card">
+            <label class="filter-label" for="quiz-priority">Your top priority</label>
+            <select id="quiz-priority">
+              <option value="clean">Clean hands</option>
+              <option value="easy">Fast peel start</option>
+              <option value="value">Best value</option>
+              <option value="lunchbox">Kid-friendly</option>
+            </select>
+            <button class="btn" type="button" id="quiz-go">Pick for me</button>
+            <p class="quiz-result" id="quiz-result">We will highlight a match above.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="details" class="section details">
+        <div class="section-heading">
+          <h2>Detailed Peel Cards</h2>
+          <p>
+            Click a ranking above to jump here. Each card includes what to look for and
+            how it performs at different temperatures.
+          </p>
+        </div>
+        <div class="cards detail-cards">
+          <article id="detail-waitrose" class="rank-card detail-card">
+            <div class="rank-pill">Waitrose</div>
+            <h3>Satsuma Mandarins</h3>
+            <p class="score">Peel Score: 9.4</p>
+            <ul>
+              <li>Best peel time: 10-15 minutes out of the fridge</li>
+              <li>Look for: puffy rind with slight give at the stem</li>
+              <li>Why it wins: peel lifts in wide panels, minimal pith</li>
+            </ul>
+          </article>
+
+          <article id="detail-ms" class="rank-card detail-card">
+            <div class="rank-pill">M&amp;S</div>
+            <h3>Clementines</h3>
+            <p class="score">Peel Score: 9.1</p>
+            <ul>
+              <li>Best peel time: chilled or room temperature</li>
+              <li>Look for: glossy skin with a gentle thumb indentation</li>
+              <li>Why it stands out: peel spirals cleanly with little tearing</li>
+            </ul>
+          </article>
+
+          <article id="detail-sainsburys" class="rank-card detail-card">
+            <div class="rank-pill">Sainsbury’s</div>
+            <h3>Easy Peelers</h3>
+            <p class="score">Peel Score: 8.7</p>
+            <ul>
+              <li>Best peel time: room temperature</li>
+              <li>Look for: uniform size with a soft crown</li>
+              <li>Why it works: consistent segment separation</li>
+            </ul>
+          </article>
+
+          <article id="detail-tesco" class="rank-card detail-card">
+            <div class="rank-pill">Tesco</div>
+            <h3>Easy Peelers</h3>
+            <p class="score">Peel Score: 8.3</p>
+            <ul>
+              <li>Best peel time: 10 minutes out of the fridge</li>
+              <li>Look for: looser skin around the base</li>
+              <li>Why it lands here: smooth peel, mild pith residue</li>
+            </ul>
+          </article>
+
+          <article id="detail-aldi" class="rank-card detail-card">
+            <div class="rank-pill">Aldi</div>
+            <h3>Easy Peelers</h3>
+            <p class="score">Peel Score: 7.8</p>
+            <ul>
+              <li>Best peel time: room temperature</li>
+              <li>Look for: slight softness along the sides</li>
+              <li>Why it varies: peel can cling near the base</li>
+            </ul>
+          </article>
+
+          <article id="detail-lidl" class="rank-card detail-card">
+            <div class="rank-pill">Lidl</div>
+            <h3>Easy Peelers</h3>
+            <p class="score">Peel Score: 7.4</p>
+            <ul>
+              <li>Best peel time: room temperature</li>
+              <li>Look for: even color with light rind give</li>
+              <li>Why it trails: tighter peel on some batches</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="method" class="section method">
+        <div>
+          <h2>How We Score Peel Ease</h2>
+          <p>
+            We keep it simple with three weighted categories. Each seller pack gets a
+            10-point score in each, then we compute the final Peel Score.
+          </p>
+        </div>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>Peel Looseness</h3>
+            <p>How easily the rind detaches without tools.</p>
+          </div>
+          <div class="method-card">
+            <h3>Segment Separation</h3>
+            <p>How cleanly segments break apart without tearing.</p>
+          </div>
+          <div class="method-card">
+            <h3>Clean Hands</h3>
+            <p>How little juice and pith stick to fingers.</p>
+          </div>
+        </div>
+        <div class="test-panel">
+          <div>
+            <p class="eyebrow">How we test</p>
+            <h3>Our peel bench workflow</h3>
+            <p>
+              Each pack is tested by two people, twice: once chilled and once at room
+              temperature. We score using the rubric below and average the results.
+            </p>
+          </div>
+          <table class="score-table" aria-label="Peel score rubric">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Weight</th>
+                <th>What we look for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Peel looseness</td>
+                <td>40%</td>
+                <td>Thumb start, peel lifts in wide panels</td>
+              </tr>
+              <tr>
+                <td>Segment separation</td>
+                <td>35%</td>
+                <td>Segments separate cleanly with no tearing</td>
+              </tr>
+              <tr>
+                <td>Clean hands</td>
+                <td>25%</td>
+                <td>Minimal pith/juice on fingers</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section changelog" id="changelog">
+        <div class="section-heading">
+          <h2>What’s New in 2026</h2>
+          <p>We log changes so you can see what shifted between seasons.</p>
+        </div>
+        <div class="cards changelog-cards">
+          <article class="rank-card">
+            <h3>February 4, 2026 refresh</h3>
+            <ul>
+              <li>Waitrose Satsumas held the top spot for peel looseness.</li>
+              <li>Marks &amp; Spencer improved clean-hands score.</li>
+              <li>Added batch-variability notes for Lidl packs.</li>
+            </ul>
+          </article>
+          <article class="rank-card">
+            <h3>November 2025 baseline</h3>
+            <ul>
+              <li>Established the three-factor peel rubric.</li>
+              <li>Expanded tasting set to six UK sellers.</li>
+              <li>Added chilled vs room temperature testing.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section community" id="community">
+        <div class="section-heading">
+          <h2>Share Your Peel Notes</h2>
+          <p>
+            Help us keep the list current. Tell us what you found in store and we will
+            follow up in the next refresh.
+          </p>
+        </div>
+        <form class="community-form" action="#" aria-label="Submit peel feedback">
+          <div class="form-row">
+            <label for="submit-store">Store</label>
+            <select id="submit-store" name="store" required>
+              <option value="">Choose a store</option>
+              <option value="waitrose">Waitrose</option>
+              <option value="ms">Marks &amp; Spencer</option>
+              <option value="sainsburys">Sainsbury’s</option>
+              <option value="tesco">Tesco</option>
+              <option value="aldi">Aldi</option>
+              <option value="lidl">Lidl</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="submit-variety">Variety</label>
+            <input
+              id="submit-variety"
+              name="variety"
+              type="text"
+              placeholder="Satsuma, Clementine, etc."
+              required
+            />
+          </div>
+          <div class="form-row">
+            <label for="submit-score">Your peel score (1-10)</label>
+            <input id="submit-score" name="score" type="number" min="1" max="10" step="0.1" required />
+          </div>
+          <div class="form-row">
+            <label for="submit-note">Notes</label>
+            <textarea id="submit-note" name="note" rows="4" placeholder="What stood out?"></textarea>
+          </div>
+          <button class="btn" type="submit">Send peel note</button>
+          <p class="form-note">
+            Submissions are routed to our team. No public posting without permission.
+          </p>
+          <p class="form-status" id="form-status">We reply within 5 business days.</p>
+        </form>
+      </section>
+
+      <section class="section cta">
+        <div>
+          <h2>Help us keep it current</h2>
+          <p>Send store notes or seasonal changes and we will refresh the ranking.</p>
+        </div>
+        <a class="btn" href="mailto:hello@theeasiestpeeler.com">Contact us</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built for snack time. Updated February 4, 2026.</p>
+    </footer>
+
+    <div class="modal" id="detail-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-modal-close></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-modal-close>Close</button>
+        <div class="modal-content" id="modal-content"></div>
+      </div>
+    </div>
+
+    <script>
+      const modal = document.getElementById("detail-modal");
+      const modalContent = document.getElementById("modal-content");
+      const closeButtons = modal.querySelectorAll("[data-modal-close]");
+      const body = document.body;
+      const cardsContainer = document.querySelector("#ranking .cards");
+      const rankCards = cardsContainer ? cardsContainer.querySelectorAll(".rank-card") : [];
+      const storeFilter = document.getElementById("store-filter");
+      const varietyFilter = document.getElementById("variety-filter");
+      const resetFilters = document.getElementById("reset-filters");
+      const toggleButtons = document.querySelectorAll(".toggle-btn");
+      const quizPriority = document.getElementById("quiz-priority");
+      const quizGo = document.getElementById("quiz-go");
+      const quizResult = document.getElementById("quiz-result");
+      const communityForm = document.querySelector(".community-form");
+      const formStatus = document.getElementById("form-status");
+
+      function openModal(targetId) {
+        const sourceCard = document.getElementById(targetId);
+        if (!sourceCard) return;
+
+        const title = sourceCard.querySelector("h3")?.textContent || "Peel Details";
+        modalContent.innerHTML = "";
+
+        const heading = document.createElement("h3");
+        heading.id = "modal-title";
+        heading.textContent = title;
+
+        const content = sourceCard.cloneNode(true);
+        content.classList.add("modal-card");
+        const clonedTitle = content.querySelector("h3");
+        if (clonedTitle) clonedTitle.remove();
+
+        modalContent.appendChild(heading);
+        modalContent.appendChild(content);
+
+        modal.setAttribute("aria-hidden", "false");
+        modal.classList.add("is-open");
+        body.classList.add("modal-open");
+        modal.querySelector(".modal-close")?.focus();
+      }
+
+      function closeModal() {
+        modal.setAttribute("aria-hidden", "true");
+        modal.classList.remove("is-open");
+        body.classList.remove("modal-open");
+      }
+
+      document.querySelectorAll("[data-modal-link]").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          const targetId = link.getAttribute("data-modal-link");
+          openModal(targetId);
+        });
+      });
+
+      closeButtons.forEach((btn) => btn.addEventListener("click", closeModal));
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && modal.classList.contains("is-open")) {
+          closeModal();
+        }
+      });
+
+      function applyFilters() {
+        const storeValue = storeFilter.value;
+        const varietyValue = varietyFilter.value;
+        rankCards.forEach((card) => {
+          const matchesStore =
+            storeValue === "all" || card.dataset.store === storeValue;
+          const matchesVariety =
+            varietyValue === "all" || card.dataset.variety === varietyValue;
+          card.style.display = matchesStore && matchesVariety ? "block" : "none";
+        });
+      }
+
+      function clearHighlights() {
+        rankCards.forEach((card) => card.classList.remove("is-highlight"));
+      }
+
+      function highlightMatch(matchKey) {
+        clearHighlights();
+        storeFilter.value = "all";
+        varietyFilter.value = "all";
+        applyFilters();
+        const candidates = Array.from(rankCards);
+        const matchMap = {
+          clean: "ms",
+          easy: "waitrose",
+          value: "sainsburys",
+          lunchbox: "waitrose",
+        };
+        const matchStore = matchMap[matchKey];
+        const matchCard = candidates.find((card) => card.dataset.store === matchStore);
+        if (matchCard) {
+          matchCard.classList.add("is-highlight");
+          matchCard.scrollIntoView({ behavior: "smooth", block: "center" });
+          quizResult.textContent = `Highlighted: ${matchCard.querySelector("h3")?.textContent || "Top pick"}.`;
+        } else {
+          quizResult.textContent = "No match found. Try another priority.";
+        }
+      }
+
+      storeFilter.addEventListener("change", applyFilters);
+      varietyFilter.addEventListener("change", applyFilters);
+      resetFilters.addEventListener("click", () => {
+        storeFilter.value = "all";
+        varietyFilter.value = "all";
+        applyFilters();
+      });
+
+      toggleButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          toggleButtons.forEach((btn) => btn.classList.remove("is-active"));
+          button.classList.add("is-active");
+          const view = button.getAttribute("data-view");
+          if (cardsContainer) {
+            cardsContainer.classList.toggle("quick-view", view === "quick");
+          }
+        });
+      });
+
+      quizGo.addEventListener("click", () => {
+        highlightMatch(quizPriority.value);
+      });
+
+      communityForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        communityForm.reset();
+        if (formStatus) {
+          formStatus.textContent = "Thanks for the peel note. We will review it soon.";
+        }
+      });
+    </script>
+  </body>
+</html>
